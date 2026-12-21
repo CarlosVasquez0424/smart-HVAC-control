@@ -1,0 +1,9 @@
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Notebooks y caché de tests
+.ipynb_checkpoints/
+.pytest_cache/
